@@ -1,0 +1,6 @@
+target/
+screenshots/*.png
+.git/
+.idea/
+*.iml
+.vscode/
